@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>E-commerce</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+      integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Top Header -->
+    <div class="py-2">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between">
+          <div>
+            <a href=""><i class="ri-phone-line"></i> 01798455125</a>
+            <a href="">admin@gmail.com</a>
+          </div>
+          <div class="top-header">
+            <a href="">wishlist</a>
+            <a href="">login</a>
+            <a href="">register</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End Top Header -->
+
+    <header>
+      <nav class="navbar navbar-expand-lg bg-primary-subtle">
+        <div class="container">
+          <a class="navbar-brand" href="#">Navbar</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="product.html">product</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="productDetails.html"
+                  >product Details</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="Signup.html">Signup</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="login.html">Login</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="cart.html">cart</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="py-4 bg-danger-subtle">
+      <div class="container">
+        <nav
+          style="--bs-breadcrumb-divider: &quot;>&quot;"
+          aria-label="breadcrumb"
+        >
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">signup</li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <main>
+      <section class="py-5">
+        <div class="container">
+          <div>
+            <h4 class="mb-4 text-center">Signup</h4>
+          </div>
+
+          <form id="signupForm">
+            <div class="mb-3">
+              <label class="form-label">First Name</label>
+              <input type="text" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Last Name</label>
+              <input type="text" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Phone</label>
+              <input type="number" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">User Name</label>
+              <input type="text" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input type="password" class="form-control" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+              Signup Now
+            </button>
+          </form>
+
+          <!-- Toast -->
+          <div
+            class="toast-container position-fixed h-50 top-50 start-50 translate-middle"
+          >
+            <div
+              id="liveToast"
+              class="toast align-items-center text-bg-success border-0 h-100"
+              role="alert"
+            >
+              <div class="d-flex">
+                <div class="toast-body">Signup Successfully Completed!</div>
+
+                <button
+                  type="button"
+                  class="btn-close btn-close-white me-2 m-auto"
+                  data-bs-dismiss="toast"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- About Us -->
+          <div class="col-lg-6">
+            <h5 class="text-uppercase mb-4">About Us</h5>
+
+            <div class="row">
+              <div class="col-6">
+                <ul class="list-unstyled">
+                  <li class="mb-3">
+                    <a href="#" class="text-decoration-none text-secondary">
+                      Affiliate Program
+                    </a>
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-decoration-none text-secondary">
+                      Online Delivery
+                    </a>
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-decoration-none text-secondary">
+                      Refund and Return Policy
+                    </a>
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-decoration-none text-secondary">
+                      Blog
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="col-6">
+                <ul class="list-unstyled">
+                  <li class="mb-3">
+                    <a href="#" class="text-decoration-none text-secondary">
+                      EMI Terms
+                    </a>
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-decoration-none text-secondary">
+                      Privacy Policy
+                    </a>
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-decoration-none text-secondary">
+                      Contact Us
+                    </a>
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-decoration-none text-secondary">
+                      Career
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stay Connected -->
+          <div class="col-lg-6">
+            <h5 class="text-uppercase mb-4">Stay Connected</h5>
+
+            <h6>Star Tech Ltd</h6>
+
+            <p class="text-secondary mb-2">
+              Head Office: 28 Kazi Nazrul Islam Ave, Navana Zohura Square, Dhaka
+              1000
+            </p>
+
+            <p class="mb-1">
+              <strong>Email:</strong>
+            </p>
+
+            <p class="text-danger">webteam@startechbd.com</p>
+          </div>
+        </div>
+
+        <hr class="border-secondary my-4" />
+
+        <!-- Bottom Footer -->
+        <div
+          class="d-flex flex-column flex-lg-row justify-content-between align-items-center"
+        >
+          <p class="text-secondary">
+            © <span id="year"></span> Star Tech Ltd | All rights reserved
+          </p>
+
+          <p class="text-secondary">
+            Powered By: Star Tech | <span id="time"></span>
+          </p>
+
+          <script>
+            // Year
+            document.getElementById("year").innerText =
+              new Date().getFullYear();
+
+            // Time
+            function updateTime() {
+              const now = new Date();
+              document.getElementById("time").innerText =
+                now.toLocaleTimeString();
+            }
+
+            updateTime();
+            setInterval(updateTime, 1000);
+          </script>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
